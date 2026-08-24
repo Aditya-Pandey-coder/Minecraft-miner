@@ -1,30 +1,72 @@
-# Minecraft Miner
+# ⛏ MINECRAFT MINER
 
-This repository contains the complete **Minecraft Miner** game as one self-contained `index.html` file. It uses plain HTML, CSS, and vanilla JavaScript. There is no Node.js project, package manager, build command, framework, or separate assets folder required.
+<p align="center">
+  <b>60 SECONDS · ONE RUN · HIGHEST SCORE</b>
+</p>
 
-## Run locally
+<p align="center">
+  A fast-paced browser mining game where speed, risk and precision decide your score.
+</p>
 
-Open `index.html` directly in a modern browser, or serve this folder with any static file server. The game includes the scenic background, Minecraft-style splash quotes, responsive mobile sticky timer, mining grid, score, timer, diamonds, health, TNT detonation, game-over flow, and click audio.
+---
 
-## Upload to GitHub
+## THE CONCEPT
 
-Create a new empty GitHub repository. Upload `index.html` and this `README.md` to the repository root, then commit the files to the default branch. The important requirement is that `index.html` stays at the repository root.
+Minecraft Miner takes the familiar idea of mining and turns it into a competitive
+60-second speed run.
 
-## Deploy with Netlify
+Every block is a decision.
 
-In Netlify, choose **Add new site → Import an existing project**, connect GitHub, and select this repository. Use these settings:
+**Do you play safe for consistent points, or chase diamonds while risking TNT?**
 
-| Setting | Value |
-|---|---|
-| Build command | Leave empty |
-| Publish directory | `.` |
-| Base directory | Leave empty |
-|
+Mine valuable resources, maintain your combo, protect your hearts and push your
+score as high as possible before time runs out.
 
-Click **Deploy site**. Because the game is already a complete static HTML file, Netlify does not need to install dependencies or run a build step.
+---
 
-You can also use Netlify Drop by dragging the repository folder or the single `index.html` file into the Netlify Drop area.
+## GAMEPLAY
 
-## Technical requirements
+| RESOURCE | REWARD |
+|----------|-------:|
+| Dirt | +2 |
+| Stone | +1 |
+| Coal | +5 |
+| Diamond | +20 |
+| TNT | -1 ❤️ |
 
-The game is self-contained and uses only HTML, CSS, and vanilla JavaScript. All visual assets and the click sound are embedded in `index.html` as data URLs, so no external runtime asset path is required. The only optional external requests are the Google Fonts links; the fallback fonts keep the game functional if those requests are unavailable.
+### Your Run
+
+**01** — Start the 60-second round  
+**02** — Mine blocks from the grid  
+**03** — Prioritize high-value resources  
+**04** — Build your combo  
+**05** — Avoid TNT  
+**06** — Finish with the highest score possible  
+
+---
+
+## FEATURES
+
+- **60-Second Speedrun** — Every second matters.
+- **Dynamic Mining Grid** — New blocks create new decisions.
+- **Risk / Reward System** — Valuable ores come with dangerous alternatives.
+- **Combo Mechanic** — Keep mining to maintain your momentum.
+- **Health System** — Start with 3 hearts and avoid TNT.
+- **Live HUD** — Score, timer, diamonds, health and combo tracked in real time.
+- **Game Over Screen** — Review the result of your run.
+
+---
+
+## TECH STACK
+
+**HTML5** · **CSS3** · **JavaScript**
+
+Built as a lightweight browser game with no backend or external framework required.
+
+---
+
+## RUN LOCALLY
+
+```bash
+git clone https://github.com/YOUR-USERNAME/minecraft-miner.git
+cd minecraft-miner
